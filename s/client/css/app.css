@@ -1,0 +1,24 @@
+
+@layer app {
+
+html, body {
+	height: 100%;
+}
+
+body {
+	color: white;
+	background: url("./assets/solstice.webp") center / cover;
+	text-shadow: 0.1em 0.2em 0.2em #0008;
+	font-family: sans-serif;
+}
+
+body > header {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	text-align: center;
+	justify-content: center;
+}
+
+}
+

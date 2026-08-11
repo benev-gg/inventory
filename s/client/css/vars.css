@@ -1,0 +1,7 @@
+
+@layer vars {
+	:root, :host {
+		--alpha: #f40;
+	}
+}
+
